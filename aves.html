@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Aves Nacionales de Centroamérica</title>
+    <link rel="stylesheet" href="ave.css">
+</head>
+<body>
+
+<header>
+    Aves Nacionales de Centroamérica
+</header>
+
+<nav>
+    <a href="#">Inicio</a>
+    <a href="#">Guatemala</a>
+    <a href="#">El Salvador</a>
+    <a href="#">Honduras</a>
+    <a href="#">Nicaragua</a>
+    <a href="#">Costa Rica</a>
+    <a href="#">Panamá</a>
+</nav>
+
+<div class="container">
+    <div class="main">
+
+        <div class="section">
+            <img src="quetzal.jpg" alt="Quetzal">
+            <div>
+                <h3>Guatemala – Quetzal:</h3>
+                <p>El quetzal es el ave nacional de Guatemala. Fue escogido porque simboliza la libertad, ya que esta ave muere en cautiverio, y también representa la riqueza cultural y natural del país. Su imagen aparece en el escudo nacional y en la moneda oficial, el "quetzal".</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <img src="torogoz.jpg" alt="Torogoz">
+            <div>
+                <h3>El Salvador – Torogoz:</h3>
+                <p>El torogoz, también conocido como talapo, es el ave nacional de El Salvador. Fue elegido porque representa la unidad familiar, ya que vive en pareja de por vida y ambos padres cuidan a sus crías. Además, sus colores vivos reflejan la alegría del pueblo salvadoreño.</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <img src="guacamaya roja.jpg" alt="Guacamaya Roja">
+            <div>
+                <h3>Honduras – Guacamaya Roja:</h3>
+                <p>La guacamaya roja es el ave nacional de Honduras. Fue escogida como símbolo patrio por su belleza, plumaje colorido y su presencia en la historia y cultura maya. Representa la riqueza natural y la biodiversidad del país.</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <img src="guardabarranco.jpg" alt="Guardabarranco">
+            <div>
+                <h3>Nicaragua – Guardabarranco:</h3>
+                <p>El guardabarranco es el ave nacional de Nicaragua. Fue escogida por sus vibrantes colores y porque habita en varias zonas del país. Simboliza la libertad, la belleza natural y la identidad del pueblo nicaragüense.</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <img src="yiguirro.jpg"" alt="Yigüirro">
+            <div>
+                <h3>Costa Rica – Yigüirro:</h3>
+                <p>El yigüirro fue declarado ave nacional de Costa Rica en 1977. Se escogió porque su canto anuncia el inicio de la época lluviosa, vital para la agricultura costarricense. Representa la esperanza, el trabajo y la conexión del pueblo con la naturaleza.</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <img src="aguila.arpia.jpg" alt="Águila Harpía">
+            <div>
+                <h3>Panamá – Águila Harpía:</h3>
+                <p>El águila harpía es el ave nacional de Panamá. Fue escogida por ser una de las aves de presa más poderosas del mundo y símbolo de la fortaleza y soberanía del país. Además, refleja la importancia de conservar la fauna panameña.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <aside class="sidebar">
+        <h4>Regiones de Centroamérica</h4>
+        <ul> 
+        <li><a href="https://www.barcelo.com/pinandtravel/es/cultura-guatemala-tradiciones-costumbres/"> Guatemala</a></li
+            <li><a href="https://www.uber.com/es-SV/blog/tradiciones-de-san-salvador/">El salvador</a></li>
+            <li><a href="https://www.turismoconcafe.com/culturaytradicion">Honduras</a></li>
+            <li><a href="https://www.visitanicaragua.com/cultura/">Nicaragua</a></li>
+            <li><a href="https://www.mcj.go.cr/">costa rica</a></li>
+            <li><a href="https://es.tourismpanama.com/cultura-cocina/sitios-historicos/">Panama</a></li>
+        </ul>
+
+        <div style="text-align: center;">
+            <img src="yo sonriendo.jpg" alt="Perfil" width="60">
+            <p><strong>Reynaldo Lozano:</strong><br> Estudiante de Ingenieria</p>
+        </div>
+
+        <div style="margin: 10px 0;">
+            <p><strong>Guía realizada por:</strong><br>Reynaldo Loz</p>
+            <p><strong>Ciclo:</strong> 4</p>
+        </div>
+
+        <p><strong>Correo:</strong><br>reynaldo.lozano24@est.unanleon.edu.ni</p>
+
+        <!-- Botón para comentario -->
+        <button id="btnComentar">Envíe su comentario</button>
+
+        <!-- Contenedor para mostrar comentarios -->
+        <div id="comentarios" style="margin-top:15px; border-top:1px solid #ccc; padding-top:10px;">
+            <h4>Comentarios:</h4>
+            <ul id="listaComentarios" style="list-style:none; padding-left:0;"></ul>
+        </div>
+
+        <hr>
+
+        <!-- Publicidad -->
+        <img src="pafleto1.jpg" alt="Publicidad 1" style="width: 100%; margin-top: 10px;">
+        <img src="panfleto2.jpg" alt="Publicidad 2" style="width: 100%; margin-top: 10px;">
+
+        <a href="#">Ir arriba</a>
+    </aside>
+</div>
+
+<footer>
+    Página creada con fines educativos.
+</footer>
+
+<!-- Script para comentarios -->
+<script>
+  const listaComentarios = document.getElementById('listaComentarios');
+  const btnComentar = document.getElementById('btnComentar');
+
+  function cargarComentarios() {
+    const comentarios = JSON.parse(localStorage.getItem('comentarios')) || [];
+    listaComentarios.innerHTML = '';
+    comentarios.forEach(c => {
+      const li = document.createElement('li');
+      li.textContent = c;
+      li.style.padding = '6px 0';
+      li.style.borderBottom = '1px solid #ddd';
+      listaComentarios.appendChild(li);
+    });
+  }
+
+  btnComentar.addEventListener('click', () => {
+    const comentario = prompt('Por favor, escribe tu comentario:');
+    if(comentario && comentario.trim() !== '') {
+      const comentarios = JSON.parse(localStorage.getItem('comentarios')) || [];
+      comentarios.push(comentario.trim());
+      localStorage.setItem('comentarios', JSON.stringify(comentarios));
+      cargarComentarios();
+    }
+  });
+
+  cargarComentarios();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reutilización de Envases Tetra Pak: Soluciones Reales y Plataforma Colaborativa</title>
+  <meta name="description" content="Explora soluciones innovadoras para reutilizar Tetra Pak en construcción, mobiliario, agricultura y más. Únete a nuestra plataforma colaborativa para impacto social y ambiental en comunidades vulnerables.">
+  <meta name="keywords" content="Tetra Pak, reciclaje, reutilización, economía circular, comunidades vulnerables, innovación sustentable, construcción ecológica, marketplace reciclaje">
+  <!-- Open Graph para compartir -->
+  <meta property="og:title" content="Reutilización de Tetra Pak - Plataforma Colaborativa">
+  <meta property="og:description" content="Soluciones reales y plataforma digital para reutilizar envases Tetra Pak. Reduce residuos, genera ingresos y fomenta sustentabilidad.">
+  <meta property="og:image" content="https://via.placeholder.com/1200x630/4CAF50/FFFFFF?text=Tetra+Pak+Reutiliza">
+  <meta property="og:url" content="https://tu-plataforma.com">
+  <!-- Theme color ecológico -->
+  <meta name="theme-color" content="#4CAF50">
+  <style>
+    /* Variables CSS de la Paleta Temática - Completa y Visible */
+    :root {
+      --verde-sustentable: #4CAF50; /* Verde para soluciones y CTAs */
+      --azul-liquido: #87CEEB; /* Azul para fondos de líquidos */
+      --marron-carton: #8B4513; /* Marrón para cartón natural */
+      --gris-aluminio: #B0C4DE; /* Gris para aluminio metálico */
+      --amarillo-impacto: #FFD700; /* Amarillo para impacto económico */
+      --rojo-problema: #CD5C5C; /* Rojo suave para problemas */
+      --blanco-transparente: #F8F8FF; /* Blanco para cards */
+      --gris-oscuro: #333333; /* Texto principal */
+      --verde-oscuro: #2E7D32; /* Hover verde */
+      --gradiente-ecologico: linear-gradient(135deg, var(--verde-sustentable), var(--azul-liquido));
+      --sombra-suave: 0 4px 12px rgba(139, 69, 19, 0.1); /* Sombra cartón */
+      --borde-aluminio: 1px solid var(--gris-aluminio);
+      --transicion-suave: all 0.3s ease-in-out;
+      --fuente-principal: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      --fuente-titulo: 2.5rem;
+      --espaciado-seccion: 80px;
+    }
+
+    /* Reset - Asegura Visibilidad */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: var(--fuente-principal);
+      line-height: 1.6;
+      color: var(--gris-oscuro);
+      background: var(--gradiente-ecologico);
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+      display: block; /* Visible por defecto */
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header - Visible y Temático */
+    header {
+      background: linear-gradient(180deg, var(--azul-liquido), rgba(135, 206, 235, 0.8));
+      padding: var(--espaciado-seccion) 0;
+      box-shadow: var(--sombra-suave);
+      border-bottom: 4px solid var(--verde-sustentable);
+      text-align: center;
+      display: block; /* Visible */
+    }
+
+    header h1 {
+      font-size: var(--fuente-titulo);
+      color: var(--blanco-transparente);
+      margin-bottom: 15px;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+      display: block; /* Visible */
+    }
+
+    header p {
+      font-size: 1.3em;
+      color: var(--gris-oscuro);
+      max-width: 800px;
+      margin: 0 auto 30px;
+      background: rgba(255,255,255,0.9);
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: var(--sombra-suave);
+      display: block; /* Visible */
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+      display: block; /* Visible */
+    }
+
+    nav a {
+      color: var(--azul-liquido);
+      text-decoration: none;
+      font-weight: bold;
+      padding: 12px 25px;
+      border-radius: 25px;
+      background: rgba(248, 248, 255, 0.8);
+      transition: var(--transicion-suave);
+      border: var(--borde-aluminio);
+      box-shadow: var(--sombra-suave);
+      margin: 5px;
+      display: inline-block; /* Visible */
+    }
+
+    nav a:hover {
+      background: var(--verde-sustentable);
+      color: white;
+      transform: translateY(-3px);
+      box-shadow: 0 6px 20px rgba(76, 175, 80, 0.3);
+    }
+
+    /* Secciones - Visible por Defecto */
+    section {
+      padding: var(--espaciado-seccion) 0;
+      display: block; /* Visible inmediato */
+      opacity: 1; /* Sin ocultamiento inicial */
+      transform: none; /* Sin translate */
+    }
+
+    section h2 {
+      font-size: 2.2em;
+      text-align: center;
+      color: var(--verde-sustentable);
+      margin-bottom: 40px;
+      position: relative;
+      display: block; /* Visible */
+    }
+
+    section h2::after {
+      content: '';
+      position: absolute;
+      bottom: -15px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 80px;
+      height: 4px;
+      background: var(--amarillo-impacto);
+      border-radius: 2px;
+      box-shadow: 0 2px 4px rgba(255, 215, 0, 0.3);
+    }
+
+    section p {
+      font-size: 1.1em;
+      margin-bottom: 25px;
+      text-align: justify;
+      max-width: 900px;
+      margin-left: auto;
+      margin-right: auto;
+      background: rgba(248, 248, 255, 0.9);
+      padding: 20px;
+      border-radius: 10px;
+      border-left: 5px solid var(--azul-liquido);
+      box-shadow: var(--sombra-suave);
+      display: block; /* Visible */
+    }
+
+    /* Sección Introducción - Azul Líquido */
+    #introduccion {
+      background: rgba(135, 206, 235, 0.1);
+      border: var(--borde-aluminio);
+      display: block; /* Visible */
+    }
+
+    #introduccion h2 {
+      color: var(--azul-liquido);
+    }
+
+    #introduccion p {
+      font-size: 1.2em;
+      text-align: center;
+      background: none;
+      padding: 0;
+      box-shadow: none;
+      border-left: none;
+      display: block; /* Visible */
+    }
+
+    /* Sección Problema - Rojo Suave */
+    #problema {
+      background: linear-gradient(180deg, rgba(205, 92, 92, 0.1), rgba(248, 248, 255, 0.9));
+      border: 2px solid var(--rojo-problema);
+      display: block; /* Visible */
+    }
+
+    #problema h2 {
+      color: var(--rojo-problema);
+    }
+
+    #problema ul {
+      list-style: none;
+      padding: 0;
+      max-width: 600px;
+      margin: 20px auto;
+      display: grid;
+      gap: 15px;
+      display: block; /* Visible */
+    }
+
+    #problema li {
+      background: rgba(205, 92, 92, 0.05);
+      padding: 15px;
+      border-radius: 8px;
+      border-left: 4px solid var(--rojo-problema);
+      position: relative;
+      transition: var(--transicion-suave);
+      margin-bottom: 15px;
+      display: block; /* Visible */
+    }
+
+    #problema li:hover {
+      background: rgba(205, 92, 92, 0.1);
+      transform: translateX(5px);
+    }
+
+    #problema li::before {
+      content: "⚠️"; /* Emoji fallback para icon (visible sin Font Awesome) */
+      position: absolute;
+      left: 15px;
+      top: 15px;
+      font-size: 1.2em;
+    }
+
+    #problema li p {
+      margin-left: 30px;
+      background: none;
+      padding: 0;
+      border-left: none;
+      box-shadow: none;
+      display: block; /* Visible */
+    }
+
+    /* Sección Soluciones - Verde */
+    #soluciones {
+      background: linear-gradient(180deg, rgba(76, 175, 80, 0.05), var(--blanco-transparente));
+      border-top: 4px solid var(--verde-sustentable);
+      display: block; /* Visible */
+    }
+
+    #soluciones h2 {
+      color: var(--verde-sustentable);
+    }
+
+    .soluciones-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+      display: block; /* Visible */
+    }
+
+    .card-solucion {
+      background: linear-gradient(180deg, var(--blanco-transparente), rgba(248, 248, 255, 0.8));
+      border: var(--borde-aluminio);
+      border-top: 4px solid var(--marron-carton);
+      border-radius: 15px;
+      padding: 30px;
+      box-shadow: var(--sombra-suave);
+      transition: var(--transicion-suave);
+      position: relative;
+      overflow: hidden;
+      margin-bottom: 20px;
+      display: block; /* Visible */
+    }
+
+    .card-solucion::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--marron-carton), var(--gris-aluminio));
+    }
+
+    .card-solucion:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 30px rgba(139, 69, 19, 0.2);
+      border-color: var(--verde-sustentable);
+    }
+
+    .card-solucion h3 {
+      color: var(--marron-carton);
+      margin-bottom: 20px;
+      font-size: 1.5em;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      display: block; /* Visible */
+    }
+
+    .card-solucion h3::before {
+      content: "📦"; /* Emoji para icon (visible) */
+      font-size: 1.2em;
+    }
+
+    .card-solucion ul {
+      list-style: none;
+      padding: 0;
+      display: block; /* Visible */
+    }
+
+    .card-solucion li {
+      margin-bottom: 12px;
+      padding-left: 25px;
+      position: relative;
+      font-size: 1em;
+      line-height: 1.5;
+      display: block; /* Visible */
+    }
+
+    .card-solucion li::before {
+      content: "✓"; /* Check simple (visible sin font) */
+      color: var(--verde-sustentable);
+      position: absolute;
+      left: 0;
+      font-weight: bold;
+    }
+
+    /* Sección Propuesta - Azul */
+    #propuesta {
+      background: linear-gradient(180deg, rgba(135, 206, 235, 0.1), var(--blanco-transparente));
+      border: 2px solid var(--azul-liquido);
+      display: block; /* Visible */
+    }
+
+    #propuesta h2 {
+      color: var(--azul-liquido);
+    }
+
+    .propuesta-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      margin-top: 30px;
+      display: block; /* Visible */
+    }
+
+    @media (max-width: 768px) {
+      .propuesta-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .propuesta-item {
+      background: var(--blanco-transparente);
+      padding: 25px;
+      border-radius: 12px;
+      border-left: 5px solid var(--azul-liquido);
+      box-shadow: var(--sombra-suave);
+      transition: var(--transicion-suave);
+      margin-bottom: 20px;
+      display: block; /* Visible */
+    }
+
+    .propuesta-item:hover {
+      border-left-color: var(--verde-sustentable);
+      transform: translateX(5px);
+    }
+
+    .propuesta-item h3 {
+      color: var(--azul-liquido);
+      margin-bottom: 15px;
+      font-size: 1.4em;
+      display: block; /* Visible */
+    }
+
+    .propuesta-item h3::before {
+      content: "💡"; /* Emoji lightbulb */
+    }
+
+    .propuesta-item ul {
+      list-style: none;
+      padding: 0;
+      display: block; /* Visible */
+    }
+
+    .propuesta-item li {
+      margin-bottom: 10px;
+      padding-left: 20px;
+      position: relative;
+      display: block; /* Visible */
+    }
+
+    .propuesta-item li::before {
+      content: "•"; /* Bullet simple */
+      color: var(--amarillo-impacto);
+      position: absolute;
+      left: 0;
+    }
+
+    /* Sección Impacto - Amarillo */
+    #impacto {
+      background: linear-gradient(180deg, rgba(255, 215, 0, 0.08), var(--blanco-transparente));
+      border-top: 4px solid var(--amarillo-impacto);
+      display: block; /* Visible */
+    }
+
+    #impacto h2 {
+      color: var(--amarillo-impacto);
+    }
+
+    .impacto-stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+      display: block; /* Visible */
+    }
+
+    .stat-item {
+      background: linear-gradient(180deg, var(--blanco-transparente), rgba(255, 215, 0, 0.1));
+      padding: 25px;
+      border-radius: 12px;
+      text-align: center;
+      border: var(--borde-aluminio);
+      box-shadow: var(--sombra-suave);
+      transition: var(--transicion-suave);
+      margin-bottom: 20px;
+      display: block; /* Visible */
+    }
+
+    .stat-item:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 25px rgba(255, 215, 0, 0.2);
+    }
+
+    .stat-item h3 {
+      color: var(--amarillo-impacto);
+      font-size: 1.8em;
+      margin-bottom: 10px;
+      display: block; /* Visible */
+    }
+
+    .stat-item p {
+      font-size: 1em;
+      color: var(--gris-oscuro);
+      display: block; /* Visible */
+    }
+
+    /* Sección Únete - Verde Acción */
+    #unete {
+      background: linear-gradient(180deg, rgba(76, 175, 80, 0.1), var(--blanco-transparente));
+      border-top: 4px solid var(--verde-sustentable);
+      text-align: center;
+      display: block; /* Visible */
+    }
+
+    #unete h2 {
+      color: var(--verde-sustentable);
+    }

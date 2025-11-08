@@ -1,0 +1,124 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Estilo general */
+body {
+  font-family: Georgia, serif;
+  background-color: #ffffff;
+  color: #333;
+}
+
+/* Encabezado */
+header {
+  background-color: #b2d8a7;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+/* Navegación tipo pestañas */
+nav {
+  background-color: #d9edc2;
+  padding: 8px 0;
+  text-align: center;
+}
+
+nav a {
+  margin: 0 12px;
+  color: #444;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* Contenedor principal */
+.container {
+  display: flex;
+  margin: 20px;
+  gap: 20px;
+}
+
+/* Estilo de secciones de contenido */
+.main .section {
+  background-color: #eaffdc;
+  border: 2px solid #b2d8a7;
+  border-radius: 8px;
+  display: flex;
+  padding: 12px;
+  margin-bottom: 20px;
+}
+
+.main .section img {
+  width: 160px;
+  height: auto;
+  margin-right: 12px;
+  border-radius: 6px;
+}
+
+/* Sidebar / barra lateral */
+.sidebar {
+  background-color: #f7f1c0;
+  padding: 12px;
+  border: 2px solid #e4d3a1;
+  border-radius: 8px;
+  width: 260px;
+  font-size: 0.95em;
+}
+
+.sidebar h4 {
+  margin-bottom: 10px;
+}
+
+.sidebar ul {
+  list-style: none;
+  margin-bottom: 15px;
+}
+
+.sidebar ul li {
+  margin-bottom: 6px;
+}
+
+/* Botón y enlaces en sidebar */
+.sidebar button {
+  width: 100%;
+  padding: 8px;
+  margin: 10px 0;
+  background-color:#b2d8a7;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.sidebar a {
+  display: inline-block;
+  margin-top: 12px;
+  color: #444;
+  text-decoration: none;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  font-size: 1.0em;
+  color: #555;
+  padding: 12px 0;
+  margin-top: 20px;
+}
+
+.perfil img {
+  border-radius: 50%;
+  width: 80px;   
+  height: 80px;  
+  object-fit: cover; 
+}
+p {
+      text-align: justify;
+      font-family: Arial, sans-serif;
+      font-size: 21px;
+      line-height: 2;
+    }
